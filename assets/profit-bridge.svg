@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="472" viewBox="0 0 1080 472" role="img" aria-labelledby="title desc"><title id="title">Northstar Office gross profit bridge</title><desc id="desc">Gross profit fell from $460,241 to $419,140 as higher discounts and product costs outweighed gross sales growth.</desc><rect width="1080" height="472" rx="16" fill="#F5F8FA"/>
+<text x="40" y="39" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#077B70" text-anchor="start">NORTHSTAR OFFICE    /    SALES ANALYSIS</text>
+<text x="1040" y="39" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#516C7C" text-anchor="end">Fictional data   •   USD</text>
+<text x="40" y="85" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#172D3D" text-anchor="start">How gross profit changed</text>
+<text x="1040" y="85" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#BF4935" text-anchor="end">−$41,101   (−8.9%)</text>
+<line x1="37" y1="380" x2="1043" y2="380" stroke="#BFCFD6" stroke-width="1.5" />
+<line x1="214" y1="207.87" x2="266" y2="207.87" stroke="#8CA6B1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="66" y="207.87" width="148" height="172.13" rx="5" fill="#122F42"/>
+<text x="140" y="194.87" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#122F42" text-anchor="middle">$460,241</text>
+<text x="140" y="412" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#172D3D" text-anchor="middle">Prior profit</text>
+<text x="140" y="439" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#516C7C" text-anchor="middle">Jul 20 – Aug 16</text>
+<line x1="414" y1="136.95" x2="466" y2="136.95" stroke="#8CA6B1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="266" y="136.95" width="148" height="70.92" rx="5" fill="#077B70"/>
+<text x="340" y="123.94999999999999" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#077B70" text-anchor="middle">+$189,630</text>
+<text x="340" y="412" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#172D3D" text-anchor="middle">Gross sales</text>
+<text x="340" y="439" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#516C7C" text-anchor="middle">Increase</text>
+<line x1="614" y1="183.57" x2="666" y2="183.57" stroke="#8CA6B1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="466" y="136.95" width="148" height="46.62" rx="5" fill="#BF4935"/>
+<text x="540" y="123.94999999999999" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#BF4935" text-anchor="middle">−$124,670</text>
+<text x="540" y="412" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#172D3D" text-anchor="middle">Discounts</text>
+<text x="540" y="439" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#516C7C" text-anchor="middle">Increase</text>
+<line x1="814" y1="223.24" x2="866" y2="223.24" stroke="#8CA6B1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="666" y="183.57" width="148" height="39.67" rx="5" fill="#BF4935"/>
+<text x="740" y="170.57" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#BF4935" text-anchor="middle">−$106,061</text>
+<text x="740" y="412" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#172D3D" text-anchor="middle">Product costs</text>
+<text x="740" y="439" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#516C7C" text-anchor="middle">Increase</text>
+<rect x="866" y="223.24" width="148" height="156.76" rx="5" fill="#122F42"/>
+<text x="940" y="210.24" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#122F42" text-anchor="middle">$419,140</text>
+<text x="940" y="412" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#172D3D" text-anchor="middle">Current profit</text>
+<text x="940" y="439" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#516C7C" text-anchor="middle">Aug 17 – Sep 13</text>
+</svg>
